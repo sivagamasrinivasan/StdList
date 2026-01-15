@@ -12,6 +12,7 @@ public class Student {
    private String name;  // private encapsulation principle 
     private int sid;
     private int term;
+    private int semester;
 
     /**
      * @return the name
@@ -53,5 +54,19 @@ public class Student {
      */
     public void setTerm(int term) {
         this.term = term;
+    }
+
+    /**
+     * @return the semester
+     */
+    public int getSemester() {
+        return semester;
+    }
+
+    /**
+     * @param semester the semester to set
+     */
+    public void setSemester(int semester) {
+        this.semester = semester;
     }
 }
