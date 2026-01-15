@@ -5,7 +5,7 @@
 package studentlist;
 
 /**
- *
+ * date jan 15th
  * @author kumar
  */
 public class Student {
