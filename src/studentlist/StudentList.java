@@ -28,7 +28,7 @@ public class StudentList {
       Student[] list = new Student[3]; //array of object of Student class
       list[0]=s1;
       list[1]=s2;
-      list[2]=s3; //saved objects in array
+      //list[2]=s3; //saved objects in array
       for(int i=0;i<list.length;i++)
       {
           System.out.println(list[i].getName()+ " "+ list[i].getSid());
